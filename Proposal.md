@@ -28,5 +28,10 @@ This game will be made up of a single screen where all of the functionality will
 Initial set up of entry file, webpack, and skeletons of js files. Get rendering of canvas and images.
 
 #### Day 2
-Get animations textbox and animations rendering 
+Get textbox and animations rendering 
 
+#### Day 3
+Get player interface working and smooth out 
+
+### Bonus Features
+- [ ] Add power ups such as bombs to wipe out all enemies and/or slowing down time
