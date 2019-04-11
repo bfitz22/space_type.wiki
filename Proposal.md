@@ -16,7 +16,7 @@ This project will also include:
 ### Wireframes
 This game will be made up of a single screen where all of the functionality will live. There will be instructions on the title screen for the player to hit designated keys in order to start the game, pause the game, and toggle the music and sound effects. Once the game has begun, there will be a text box for the player to interact with in order to type the oncoming words on the screen. 
 
-![image](images/proposal.png)
+![image](https://user-images.githubusercontent.com/45959280/55929045-f441bd00-5be8-11e9-8063-5b8aaf1c01c3.png)
 
 ### Technologies
 * ```Javascript``` for game logic
